@@ -223,14 +223,6 @@ Windows dotfiles and environment setup.<br>
 </td>
 </tr>
 <tr>
-<td align="right"><b>Productivity</b></td>
-<td>
-<img src="https://img.shields.io/badge/LaTeX-8957e5?style=flat-square&logo=latex&logoColor=white" alt="LaTeX">
-<img src="https://img.shields.io/badge/Microsoft_Office-8957e5?style=flat-square" alt="Microsoft Office">
-<img src="https://img.shields.io/badge/Excel-8957e5?style=flat-square" alt="Microsoft Excel">
-</td>
-</tr>
-<tr>
 <td align="right"><b>Virtualization</b></td>
 <td>
 <img src="https://img.shields.io/badge/Proxmox-da3f5a?style=flat-square&logo=proxmox&logoColor=white">
